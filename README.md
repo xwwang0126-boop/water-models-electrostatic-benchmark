@@ -1,6 +1,6 @@
 # water-models-electrostatic-benchmark
-Data and code for "A Common Condensed-Phase Electrostatic Framework Underlying Empirical Water Models". Features AMBER inputs for water &amp; dipeptides, Fortran QM/MM energy/ESP codes, and the pneq.sh EEC charge-fitting tool.
-# A Common Condensed-Phase Electrostatic Framework Underlying Empirical Water Models
+Data and code for "A Shared Condensed-Phase Electrostatic Framework Underlying Empirical Water Models". Features AMBER inputs for water &amp; dipeptides, Fortran QM/MM energy/ESP codes, and the pneq.sh EEC charge-fitting tool.
+# A Shared Condensed-Phase Electrostatic Framework Underlying Empirical Water Models
 
 This repository contains all the supporting data, molecular dynamics (MD) simulation inputs, trajectory analysis scripts, and Fortran/Python source codes for our study benchmarking modern empirical fixed-charge water models against high-level QM/MM reference calculations and QM/MM-derived electrostatic energy-based charge (EEC) models.
 
